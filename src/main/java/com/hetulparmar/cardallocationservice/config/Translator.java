@@ -1,4 +1,4 @@
-package com.hetulparmar.customerservice.config;
+package com.hetulparmar.cardallocationservice.config;
 
 import lombok.RequiredArgsConstructor;
 import org.springframework.context.MessageSource;

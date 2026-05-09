@@ -1,6 +1,6 @@
-package com.hetulparmar.customerservice.model.entity;
+package com.hetulparmar.cardallocationservice.model.entity;
 
-import com.hetulparmar.customerservice.model.enums.Status;
+import com.hetulparmar.cardallocationservice.model.enums.Status;
 import jakarta.persistence.*;
 import lombok.*;
 import lombok.experimental.SuperBuilder;

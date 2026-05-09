@@ -1,9 +1,9 @@
-package com.hetulparmar.customerservice.exception.handler;
+package com.hetulparmar.cardallocationservice.exception.handler;
 
-import com.hetulparmar.customerservice.config.Translator;
-import com.hetulparmar.customerservice.model.enums.ErrorType;
-import com.hetulparmar.customerservice.model.response.ApiErrorResponse;
-import com.hetulparmar.customerservice.model.response.EntityResponse;
+import com.hetulparmar.cardallocationservice.config.Translator;
+import com.hetulparmar.cardallocationservice.model.enums.ErrorType;
+import com.hetulparmar.cardallocationservice.model.response.ApiErrorResponse;
+import com.hetulparmar.cardallocationservice.model.response.EntityResponse;
 import lombok.RequiredArgsConstructor;
 import org.springframework.core.annotation.Order;
 import org.springframework.http.HttpHeaders;
@@ -28,7 +28,7 @@ import java.time.DateTimeException;
 import java.util.List;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
-import com.hetulparmar.customerservice.model.response.Error;
+import com.hetulparmar.cardallocationservice.model.response.Error;
 
 import static org.springframework.core.Ordered.HIGHEST_PRECEDENCE;
 

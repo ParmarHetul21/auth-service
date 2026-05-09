@@ -1,4 +1,4 @@
-package com.hetulparmar.customerservice.model.response;
+package com.hetulparmar.cardallocationservice.model.response;
 
 import com.fasterxml.jackson.annotation.JsonFormat;
 import lombok.Builder;

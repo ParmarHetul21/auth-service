@@ -1,4 +1,4 @@
-package com.hetulparmar.customerservice.model.enums;
+package com.hetulparmar.cardallocationservice.model.enums;
 
 public enum ErrorType {
     INVALID_FIELD,

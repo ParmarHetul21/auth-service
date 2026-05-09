@@ -1,7 +1,7 @@
-package com.hetulparmar.customerservice.model.response;
+package com.hetulparmar.cardallocationservice.model.response;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
-import com.hetulparmar.customerservice.model.enums.ErrorType;
+import com.hetulparmar.cardallocationservice.model.enums.ErrorType;
 import lombok.Builder;
 import lombok.Data;
 import lombok.experimental.SuperBuilder;

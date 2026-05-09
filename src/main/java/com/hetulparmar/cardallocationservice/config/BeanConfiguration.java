@@ -1,4 +1,4 @@
-package com.hetulparmar.customerservice.config;
+package com.hetulparmar.cardallocationservice.config;
 
 import org.springframework.context.MessageSource;
 import org.springframework.context.annotation.Bean;
