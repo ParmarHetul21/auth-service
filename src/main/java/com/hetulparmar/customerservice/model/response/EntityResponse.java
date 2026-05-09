@@ -1,4 +1,4 @@
-package com.hetulparmar.servicetemplate.model.response;
+package com.hetulparmar.customerservice.model.response;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;

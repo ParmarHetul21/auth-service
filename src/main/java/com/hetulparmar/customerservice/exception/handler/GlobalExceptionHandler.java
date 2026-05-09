@@ -1,9 +1,9 @@
-package com.hetulparmar.servicetemplate.exception.handler;
+package com.hetulparmar.customerservice.exception.handler;
 
-import com.hetulparmar.servicetemplate.config.Translator;
-import com.hetulparmar.servicetemplate.model.enums.ErrorType;
-import com.hetulparmar.servicetemplate.model.response.ApiErrorResponse;
-import com.hetulparmar.servicetemplate.model.response.EntityResponse;
+import com.hetulparmar.customerservice.config.Translator;
+import com.hetulparmar.customerservice.model.enums.ErrorType;
+import com.hetulparmar.customerservice.model.response.ApiErrorResponse;
+import com.hetulparmar.customerservice.model.response.EntityResponse;
 import lombok.RequiredArgsConstructor;
 import org.springframework.core.annotation.Order;
 import org.springframework.http.HttpHeaders;
@@ -28,7 +28,7 @@ import java.time.DateTimeException;
 import java.util.List;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
-import com.hetulparmar.servicetemplate.model.response.Error;
+import com.hetulparmar.customerservice.model.response.Error;
 
 import static org.springframework.core.Ordered.HIGHEST_PRECEDENCE;
 

@@ -1,4 +1,4 @@
-package com.hetulparmar.servicetemplate.config;
+package com.hetulparmar.customerservice.config;
 
 import lombok.RequiredArgsConstructor;
 import org.springframework.context.MessageSource;

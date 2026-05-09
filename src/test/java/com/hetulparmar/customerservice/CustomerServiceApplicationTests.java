@@ -1,10 +1,10 @@
-package com.hetulparmar.servicetemplate;
+package com.hetulparmar.customerservice;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class ServiceTemplateApplicationTests {
+class CustomerServiceApplicationTests {
 
 	@Test
 	void contextLoads() {
