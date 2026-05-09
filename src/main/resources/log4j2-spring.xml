@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="INFO">
+    <Properties>
+        <Property name="APP_NAME">${spring:spring.application.name}</Property>
+        <Property name="APP_VERSION">0.0.1-SNAPSHOT</Property>
+        <Property name="APP_TYPE">web-app</Property>
+        <Property name="LOG_EXCEPTION_CONVERSION_WORD">%xwEx</Property>
+        <Property name="LOG_LEVEL_PATTERN">%5p</Property>
+        <Property name="LOG_PATH">${sys:LOG_PATH:-./logs}</Property>
+        <Property name="LOG_DATEFORMAT_PATTERN">[yyyy-MM-dd HH:mm:ss.SSS]</Property>
+        <Property name="CONSOLE_LOG_PATTERN">%clr{[${sys:APP_NAME}]}{magenta} %clr{%d{${LOG_DATEFORMAT_PATTERN}}}{faint} %clr{${LOG_LEVEL_PATTERN}} %clr{[%15.15t]}{faint} %clr{%-40.40c{1.2.}}{cyan} %clr{:}{faint} %m%n${sys:LOG_EXCEPTION_CONVERSION_WORD}</Property>
+    </Properties>
+    <Appenders>
+        <Console name="LogToConsole" target="SYSTEM_OUT">
+            <PatternLayout pattern="${sys:CONSOLE_LOG_PATTERN}" />
+        </Console>
+        <RollingFile name="LogToFile" filePattern="${sys:LOG_PATH}/%d{yyyy-MM}/${sys:APP_NAME}-%d{yyyy-MM-dd}-%i.log.json">
+            <JsonLayout compact="true"
+                        locationInfo="true"
+                        eventEol="true"
+                        properties="true"
+                        stacktraceAsString="true"
+                        includeTimeMillis="true">
+                <KeyValuePair key="appName" value="${sys:APP_NAME}"/>
+                <KeyValuePair key="version" value="${sys:APP_VERSION}"/>
+                <KeyValuePair key="appType" value="${sys:APP_TYPE}"/>
+            </JsonLayout>
+            <Policies>
+                <SizeBasedTriggeringPolicy size="5 MB" />
+            </Policies>
+        </RollingFile>
+    </Appenders>
+    <Loggers>
+        <Root level="INFO">
+            <AppenderRef ref="LogToFile"/>
+            <AppenderRef ref="LogToConsole"/>
+        </Root>
+    </Loggers>
+</Configuration>
